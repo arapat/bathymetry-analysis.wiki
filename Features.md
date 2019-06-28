@@ -1,13 +1,13 @@
 * lon: longitude - maybe remove
 * lat: latitude - maybe remove
-* depth: depth_measured
+* depth_measured
 * sigh - ignore
-* SID - use only for partition, training, and testing
+* SID - use only for partition, training, and testing: also the same as a single file
 * DATA_TYPE - multibeam, single beam, nautical chart, grid
 * YEAR 
 * INST_SHIP
-* pred
-* depth minus predicted
+* predicted_depth
+* depth_measured minus predicted_depth
 * id - ignore
 * d10
 * d20
