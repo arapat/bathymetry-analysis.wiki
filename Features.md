@@ -2,7 +2,7 @@
 * lat: latitude - maybe remove
 * depth: depth_measured
 * sigh - ignore
-* SID - ignore
+* SID - use only for partition, training, and testing
 * DATA_TYPE - multibeam, single beam, nautical chart, grid
 * YEAR 
 * INST_SHIP
