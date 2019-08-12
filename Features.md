@@ -1,4 +1,4 @@
-* SID - use only for partitioning data. Specifically, the data points from each SID will either be used for training or testing, but not both.
+* SID: use only for partitioning data. Specifically, the data points from each SID will either be used for training or testing, but not both.
 * depth_measured: the depth measured by the crew
 * DATA_TYPE: multi-beam, single beam, nautical chart, grid
 * YEAR
