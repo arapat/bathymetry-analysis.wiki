@@ -1,4 +1,3 @@
-* SID: use only for partitioning data. Specifically, the data points from each SID will either be used for training or testing, but not both.
 * depth_measured: the depth measured by the crew
 * DATA_TYPE: multi-beam, single beam, nautical chart, grid
 * YEAR: Year the survey was conducted
@@ -37,3 +36,4 @@ Following features will be removed from training:
 * lat: latitude
 * sigh
 * id
+* SID: use only for partitioning data. Specifically, the data points from each SID will either be used for training or testing, but not both.
