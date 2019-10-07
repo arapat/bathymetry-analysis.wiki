@@ -1,6 +1,8 @@
 Add:
 
-* depth_measured - (some medium of the input itself)
+* (depth_measured - medium) / variance
+* correlation between gravity and sediment
+
 
 ---
 
