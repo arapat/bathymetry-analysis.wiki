@@ -1,3 +1,8 @@
+Add:
+
+* depth_measured - (some medium of the input itself)
+
+
 * depth_measured: the depth measured by the crew
 * DATA_TYPE: multi-beam, single beam, nautical chart, grid
 * YEAR: Year the survey was conducted
