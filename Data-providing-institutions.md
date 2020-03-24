@@ -28,6 +28,9 @@ There are two institutions, JAMSTEC and NGA, that have the cruises in two subset
 
 ## Entropy of measures
 
+
+|| overall |  train set |  validate set |  test set |
+|-----------------------|-------------------|-------|-------|-------|
 | **AGSO** | 48 (25.31) | 35 (22.08) | 7 (2.78) | 6 (2.85)|
 | **JAMSTEC** | 538 (165.75) | 379 (121.12) | 80 (27.72) | 79 (18.43)|
 | **JAMSTEC2** | 150 (42.70) | 105 (29.93) | 23 (8.47) | 22 (4.98)|
