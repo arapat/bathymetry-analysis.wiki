@@ -26,7 +26,7 @@ There are two institutions, JAMSTEC and NGA, that have the cruises in two subset
 | **US_multi**		|	5.30 |	5.61 |	6.43 |	2.63 |
 
 
-## Entropy of measures
+## Number of measures from each institutions and perplexity
 
 
 || overall |  train set |  validate set |  test set |
