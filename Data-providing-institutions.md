@@ -12,6 +12,11 @@ We use the data from 7 institutions for training:
 
 There are two institutions, JAMSTEC and NGA, that have the cruises in two subsets. We train two models for the two subsets, and test them individually, so that we can evaluate if the model trained on one subset can generalize to the other.
 
+### How we divide data
+
+TODO
+
+
 ## Edit rate
 || overall edit rate | edit rate in train set | edit rate in validate set | edit rate in test set |
 |-----------------------|-------------------|-------|-------|-------|
