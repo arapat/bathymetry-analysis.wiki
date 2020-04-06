@@ -74,6 +74,20 @@ TODO
 | **SIO**		|	40.9 |	30.4 |	5.4 |	5.1 |
 | **US_multi**		|	52.5 |	36.0 |	8.7 |	7.9 |
 
+## Data types
+
+|                 | unknown. | multi-beam  | grid          | single-beam   | Point measurement |
+|-----------------|----------|-------------|---------------|---------------|---------------|
+| AGSO		  | 21.0 M | 	         0 |	         0 |	         0 |	         0 |	
+| SIO		  |        0 | 	  11.6 M |	  29.6 M |	         0 |	         0 |	
+| NGDC		  |        0 | 	 112.8 M |	         0 |	  12.6 M |	         0 |	
+| US_multi	  |        0 | 	  52.6 M |	         0 |	         0 |	         0 |	
+| JAMSTEC	  |        0 |    90.1 M |	         0 |	         0 |	         0 |	
+| JAMSTEC2	  |        0 | 	   6.1 M |	         0 |	         0 |	         0 |	
+| NOAA_geodas	  |        0 | 	         0 |	         0 |	  39.2 M |	         0 |	
+| NGA		  |        0 | 	         0 |	         0 |	   4.7 M |	         0 |	
+| NGA2		  |        0 | 	         0 |	         0 |	   9.6 M |	         0 |
+
 
 ## Institutions not used
 
