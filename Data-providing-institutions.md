@@ -18,6 +18,23 @@ TODO
 
 
 ## Edit rate
+
+### After splitting into chunks
+
+|| overall edit rate | edit rate in train set | edit rate in validate set | edit rate in test set |
+|-----------------------|-------------------|-------|-------|-------|
+| **AGSO**		|	0.72 |	0.64 |	0.35 |	1.35 |
+| **JAMSTEC**		|	0.57 |	0.66 |	0.42 |	0.23 |
+| **JAMSTEC2**		|	6.45 |	5.74 |	6.31 |	12.57 |
+| **NGA**		|	21.29 |	21.23 |	24.13 |	18.98 |
+| **NGA2**		|	0.12 |	0.11 |	0.12 |	0.13 |
+| **NGDC**		|	4.20 |	3.85 |	4.20 |	5.77 |
+| **NOAA_geodas**		|	10.39 |	10.64 |	9.84 |	9.82 |
+| **SIO**		|	13.11 |	12.72 |	15.00 |	13.00 |
+| **US_multi**		|	5.06 |	4.66 |	4.60 |	7.17 |
+
+### Original
+
 || overall edit rate | edit rate in train set | edit rate in validate set | edit rate in test set |
 |-----------------------|-------------------|-------|-------|-------|
 | **AGSO**		|	0.77 |	0.36 |	2.08 |	0.12 |
@@ -31,8 +48,23 @@ TODO
 | **US_multi**		|	5.30 |	5.61 |	6.43 |	2.63 |
 
 
-## Number of measures from each institutions and perplexity
+## Number of cruises from each institutions and perplexity
 
+### After splitting into chunks
+
+|| overall |  train set |  validate set |  test set |
+|-----------------------|-------------------|-------|-------|-------|
+| **AGSO** | 209 (201.32) | 144 (138.94) | 31 (29.16) | 34 (33.22)|
+| **JAMSTEC** | 1088 (888.69) | 773 (641.08) | 159 (124.48) | 156 (123.16)|
+| **JAMSTEC2** | 168 (84.81) | 128 (63.52) | 25 (12.50) | 15 (8.88)|
+| **NGA** | 2034 (1200.50) | 1408 (825.80) | 302 (180.07) | 324 (194.68)|
+| **NGA2** | 1921 (1918.99) | 1347 (1345.58) | 302 (302.00) | 272 (271.41)|
+| **NGDC** | 3974 (1785.70) | 2754 (1240.03) | 611 (271.08) | 609 (274.65)|
+| **NOAA_geodas** | 8073 (7527.66) | 5593 (5208.89) | 1267 (1185.24) | 1213 (1133.56)|
+| **SIO** | 6037 (3901.72) | 4194 (2716.40) | 933 (608.04) | 910 (577.43)|
+| **US_multi** | 772 (565.04) | 534 (388.26) | 116 (88.05) | 122 (88.77)|
+
+### Original 
 
 || overall |  train set |  validate set |  test set |
 |-----------------------|-------------------|-------|-------|-------|
@@ -47,6 +79,7 @@ TODO
 | **US_multi** | 615 (296.38) | 432 (209.54) | 92 (45.92) | 91 (41.23)|
 
 ## Number of cruises
+
 || total num. of cruises | num. of cruises in train set | num. of cruises in validate set | num. of cruises in test set |
 |-----------------------|-------------------|-------|-------|-------|
 | **AGSO**		|	48 |	35 |	7 |	6 |
@@ -61,6 +94,22 @@ TODO
 
 
 ## Number of measurements (in millions)
+
+### After splitting into chunks
+
+|| total num. of measures | num. of measures in train set | num. of measures in validate set | num. of measures in test set |
+|-----------------------|-------------------|-------|-------|-------|
+| **AGSO**		|	19.63 |	13.53 |	2.84 |	3.26 |
+| **JAMSTEC**		|	81.37 |	59.04 |	11.23 |	11.10 |
+| **JAMSTEC2**		|	5.44 |	4.14 |	0.81 |	0.49 |
+| **NGA**		|	4.55 |	3.13 |	0.67 |	0.75 |
+| **NGA2**		|	9.59 |	6.73 |	1.51 |	1.35 |
+| **NGDC**		|	110.27 |	76.19 |	17.02 |	17.06 |
+| **NOAA_geodas**		|	35.28 |	24.38 |	5.56 |	5.34 |
+| **SIO**		|	39.59 |	27.52 |	6.10 |	5.97 |
+| **US_multi**		|	45.30 |	31.02 |	6.98 |	7.30 |
+
+### Original
 
 || total num. of measures | num. of measures in train set | num. of measures in validate set | num. of measures in test set |
 |-----------------------|-------------------|-------|-------|-------|
