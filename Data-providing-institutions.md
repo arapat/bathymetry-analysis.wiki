@@ -14,8 +14,15 @@ There are two institutions, JAMSTEC and NGA, that have the cruises in two subset
 
 ### How we divide data
 
-TODO
+We divide data in two steps:
 
+1. **Chunking:** we chunk the measurements in a cruise into multiple small segments. For the single-beam measurements, each part contains around 5,000 measurements; for the multi-beam measurements, each part contains around 100,000 measurements.
+2. **Train/test split:** we then split the segments into three sets for training, validation, and testing respectively.
+
+### Data location
+
+* Raw data: `/cryosat3/btozer/CREATE_ML_FEATURES/tsv_all`
+* Chunked data: `/cryosat3/jalafate/bathymetry/data/chulks` (typo)
 
 ## Edit rate
 
