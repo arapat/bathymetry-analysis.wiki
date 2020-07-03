@@ -1,47 +1,34 @@
-Add:
-
-* (depth_measured - medium) / variance
-* correlation between gravity and sediment
-
-
----
-
-* depth_measured: the depth measured by the crew
-* DATA_TYPE: multi-beam, single beam, nautical chart, grid
-* YEAR: Year the survey was conducted
-* INST_SHIP: Which ship was used (when known)
-* predicted_depth: the predicted depth with the gravity model
-* depth_measured minus predicted_depth
-* d10: average depth of the sea floor in the 10km grid
-* d20: average depth of the sea floor in the 20km grid
-* d60: average depth of the sea floor in the 60km grid
-* curv: Vertical gravity gradient V27.1
-* age: Age of the oceanic plate
-* rate: Plate half-spreading rate
-* sed: Sediment thickness (From Crust 1.0)
-* rough: Seafloor roughness 
-* regional_depth: Long wavelength regional depth
-
-Following features are based on the aggregations of the sea floor depth over a fixed-size grid:
-
-* depth minus MEDIAN_in_5km_blocks
-* STD_in_5km_blocks
-* NUM_in_5km_blocks
-* depth minus MEDIAN_in_10km_blocks
-* STD_in_10km_blocks
-* NUM_in_10km_blocks
-* depth minus MEDIAN_in_20km_blocks
-* STD_in_20km_blocks
-* NUM_in_20km_blocks
-* depth minus MEDIAN_in_60km_blocks
-* STD_in_60km_blocks
-* NUM_in_60km_blocks
-
-## Removed Features
-
-Following features will be removed from training:
-* lon: longitude
-* lat: latitude
-* sigh
-* id
-* SID: use only for partitioning data. Specifically, the data points from each SID will either be used for training or testing, but not both.
+| Name                                    | Example              | Description |
+|-----------------------------------------|----------------------|-------------|
+| lon                                	| 143.92            | longitude |
+| lat                                	| -43.99            | latitude |
+| depth                              	| -4637                | the depth measure |
+| pred                               	| -4633                | the predicted depth from the gravity model |
+| (pred-depth)/depth                 	| 0.00          | the relative difference between the depth measure and the prediction from the gravity model |
+| d10                                	| 0.98       | average depth of the sea floor in the 10km grid |
+| d20                                	| 0.97       | average depth of the sea floor in the 20km grid |
+| d60                                	| 0.95       | average depth of the sea floor in the 60km grid |
+| age                                	| 39.35        | age of the oceanic plate |
+| VGG                                	| 20.92        | vertical gravity gradient |
+| rate                               	| 1773.15         | plate half-spreading rate |
+| sed                                	| 1002.69        | sediment thickness |
+| roughness                          	| 23.16        | seafloor roughness |
+| G:T                                	| 0.58        |  free air gravity anomaly to topography ratio |
+| NDP2.5m                            	| 352.59        | the depth measure minus the median depth in 2.5km blocks |
+| NDP5m                              	| 1227.86        | the depth measure minus the median depth in 5km blocks |
+| NDP10m                             	| 4867.36        | the depth measure minus the median depth in 10km blocks |
+| NDP30m                             	| 28191.80        | the depth measure minus the median depth in 30km blocks |
+| STD2.5m                            	| 22.27        | the standard deviation of the depth in 2.5km blocks |
+| STD5m                              	| 42.23        | the standard deviation of the depth in 5km blocks |
+| STD10m                             	| 86.56        | the standard deviation of the depth in 10km blocks |
+| STD30m                             	| 188.40        | the standard deviation of the depth in 30km blocks |
+| MED2.5m                            	| -17.31             | the median depth in 2.5km blocks |
+| MED5m                              	| -30.94             | the median depth in 5km blocks |
+| MED10m                             	| -0.91              | the median depth in 10km blocks |
+| MED30m                             	| 1.92               | the median depth in 30km blocks |
+| D-MED2.5m/STD2.5m                  	| -0.77            | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 2.5km blocks |
+| D-MED5m/STD5m                      	| -0.73            | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 5km blocks |
+| D-MED10m/STD10m                    	| -0.01           | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 10km blocks |
+| D-MED30m/STD30m                    	| 0.01            | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 30km blocks |
+| year                               	| 2000                 | the year in which the depth was measured |
+| kind                               	| G                    | the type of the echo sounder used for the measurement |
