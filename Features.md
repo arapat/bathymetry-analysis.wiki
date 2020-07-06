@@ -1,13 +1,13 @@
-| Index | Name                                  | Example    | Description |
-|-------|---------------------------------------|------------|-------------|
-|  0    | lon                                	| 143.92     | longitude |
-|  1    | lat                                	| -43.99     | latitude |
-|  2    | depth                              	| -4637      | the depth measure |
-|  3    | pred                               	| -4633      | the predicted depth from the gravity model |
-|  4    | (pred-depth)/depth                 	| 0.00       | the relative difference between the depth measure and the prediction from the gravity model |
-|  5    | d10                                	| 0.98       | average depth of the sea floor in the 10km grid |
-|  6    | d20                                	| 0.97       | average depth of the sea floor in the 20km grid |
-|  7    | d60                                	| 0.95       | average depth of the sea floor in the 60km grid |
+| Index | Name                                  | Example    | Description | Yoav's Comments |
+|-------|---------------------------------------|------------|-------------|---|
+|  0    | lon                                	| 143.92     | longitude |  ok |
+|  1    | lat                                	| -43.99     | latitude |  ok |
+|  2    | depth                              	| -4637      | the depth measure |  Units? |
+|  3    | pred                               	| -4633      | the predicted depth from the gravity model | Units?|
+|  4    | (pred-depth)/depth                 	| 0.00       | the relative difference between the depth measure and the prediction from the gravity model | ok |
+|  5    | d10                                	| 0.98       | average depth of the sea floor in the 10km grid | According to current map? |
+|  6    | d20                                	| 0.97       | average depth of the sea floor in the 20km grid | |
+|  7    | d60                                	| 0.95       | average depth of the sea floor in the 60km grid | |
 |  8    | age                                	| 39.35      | age of the oceanic plate |
 |  9    | VGG                                	| 20.92      | vertical gravity gradient |
 |  10   | rate                               	| 1773.15    | plate half-spreading rate |
