@@ -1,3 +1,4 @@
+## Table of features from Brook through Julaiti
 | Index | Name                                  | Example    | Description | Yoav's Comments |
 |-------|---------------------------------------|------------|-------------|---|
 |  0    | lon                                	| 143.92     | longitude |  ok |
@@ -26,9 +27,12 @@
 |  23   | MED5m                              	| -30.94     | the median depth in 5km blocks | |
 |  24   | MED10m                             	| -0.91      | the median depth in 10km blocks | |
 |  25   | MED30m                             	| 1.92       | the median depth in 30km blocks | |
-|  26   | D-MED2.5m/STD2.5m                  	| -0.77      | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 2.5km blocks | |
-|  27   | D-MED5m/STD5m                      	| -0.73      | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 5km blocks | |
-|  28   | D-MED10m/STD10m                    	| -0.01      | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 10km blocks | |
-|  29   | D-MED30m/STD30m                    	| 0.01       | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 30km blocks | |
+|  26   | (D-MED2.5m)/STD2.5m                  	| -0.77      | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 2.5km blocks | |
+|  27   | (D-MED5m)/STD5m                      	| -0.73      | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 5km blocks | |
+|  28   | (D-MED10m)/STD10m                    	| -0.01      | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 10km blocks | |
+|  29   | (D-MED30m)/STD30m                    	| 0.01       | the difference between the depth measure and the median depth divided by the standard deviation of the depth, in 30km blocks | |
 |  30   | year                               	| 2000       | the year in which the depth was measured | |
 |  31   | kind                               	| G          | the type of the echo sounder used for the measurement | What are possible values and what do they mean? |
+
+## Yoav suggestions
+* Can the sattelite be trusted as low-pass filter, in other words, that low frequencies of the true map are represented correctly, but the high frequency details are missing? If this low pass is more reliable than the ships depth measurements, can we correct the ship measurements using the sattelite and only then use the features above?
