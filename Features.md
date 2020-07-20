@@ -6,6 +6,8 @@
 |  2    | depth                              	| -4637      | the depth measure | denote by **D**| meters  |
 |  3    | pred                               	| -4633      | the predicted depth from the gravity model | denote by **S** for satellite | meters |
 |  4    | (pred-depth)/depth                 	| 0.00       | the relative difference between the depth measure and the prediction from the gravity model | ok |
+|  5    | (pred-depth)/max(abs(VGG), 5)         | 0.00       | the relative difference between the depth measure and VGG | ok |
+|  6    | (pred-depth)/max(roughness, 10)       | 0.00       | the relative difference between the depth measure and seafloor roughness | ok |
 |  5    | d10                                	| 0.98       | average depth of the sea floor in the 10km grid | According to SRTM15V2.0 | denote by **M**|
 |  6    | d20                                	| 0.97       | average depth of the sea floor in the 20km grid | SRTM15V2.0 |
 |  7    | d60                                	| 0.95       | average depth of the sea floor in the 60km grid | SRTM15V2.0 |
