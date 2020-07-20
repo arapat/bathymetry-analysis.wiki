@@ -1,6 +1,6 @@
 ## Table of features from Brook through Julaiti
-| Index | Name                                  | Example    | Description | Yoav's Comments |
-|-------|---------------------------------------|------------|-------------|---|
+| Index | Name                                  | Example    | Description | Yoav's Comments | Brook |
+|-------|---------------------------------------|------------|-------------|---|---|
 |  0    | lon                                	| 143.92     | longitude |  ok |
 |  1    | lat                                	| -43.99     | latitude |  ok  |
 |  2    | depth                              	| -4637      | the depth measure | denote by **D**| meters  |
